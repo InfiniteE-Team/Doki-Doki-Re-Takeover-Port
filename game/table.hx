@@ -2,7 +2,7 @@ var table:FunkinSprite;
 
 function onCreate() {
 	table = new FunkinSprite(0, 0, true);
-	table.frames = Paths.getPath('game/stages/clubRoom/events/table', 'animated');
+	table.frames = Paths.animated('game/stages/clubRoom/events/table');
 	table.addAnim('RainTable', 'RainTable', 24, true);
 	table.addAnim('SadTable', 'SadTable', 24, true);
 	table.cameras = [camHUD];

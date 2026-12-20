@@ -12,14 +12,14 @@ var songArtist:String = '???';
 
 function createMetadata() {
 	metaName = new FlxText(20.0, 15.0, 0.0, curSong, 36);
-	metaName.setFormat(Paths.getPath('riffic.ttf', 'font'), 36, 0xFFFFFFFF, "right", flixel.text.FlxTextBorderStyle.OUTLINE, 0xFF000000);
+	metaName.setFormat(Paths.font('riffic.ttf'), 36, 0xFFFFFFFF, "right", flixel.text.FlxTextBorderStyle.OUTLINE, 0xFF000000);
 	metaName.alpha = 0.0;
 	metaName.x = FlxG.width - (metaName.width + 20.0);
 	metaName.cameras = [camHUD];
 	add(metaName);
 
 	metaIcon = new FunkinSprite(0.0, 0.0, true);
-	metaIcon.loadGraphic(Paths.getPath('game/ui/metadata/pen', 'image'));
+	metaIcon.loadGraphic(Paths.image('game/ui/metadata/pen'));
 	metaIcon.scale.set(0.35, 0.35);
 	metaIcon.setPosition(FlxG.width - (metaName.width) - 120.0, 15.0 - (metaIcon.height / 2.0) + 16.0);
 	metaIcon.alpha = 0.0;
@@ -32,7 +32,7 @@ function createMetadata() {
 		songArtist = 'Mochoco';
 
 	metaArtist = new FlxText(38, 38, 0, songArtist, 20);
-	metaArtist.setFormat(Paths.getPath('aller.ttf', 'font'), 20, 0xFFFFFFFF, "right", FlxTextBorderStyle.OUTLINE, 0xFF000000);
+	metaArtist.setFormat(Paths.font('aller.ttf'), 20, 0xFFFFFFFF, "right", FlxTextBorderStyle.OUTLINE, 0xFF000000);
 	metaArtist.alpha = 0.0;
 	metaArtist.setPosition(FlxG.width - (metaArtist.width + 20.0), metaArtist.y);
 	metaArtist.cameras = [camHUD];

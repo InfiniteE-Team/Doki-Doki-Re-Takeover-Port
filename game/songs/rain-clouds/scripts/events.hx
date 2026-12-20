@@ -5,7 +5,7 @@ final TWEEN_LENGTH:Float = 0.7;
 
 function onCreate() {
 	note = new FunkinSprite(0, 150, true);
-	note.frames = Paths.getPath('game/stages/clubRoom/events/notes', 'animated');
+	note.frames = Paths.animated('game/stages/clubRoom/events/notes');
 	note.addAnim('sayo', 'SayoNote', 24);
 	note.addAnim('bf', 'BFNote', 24);
 	note.addAnim('cow', 'CowNote', 24);
